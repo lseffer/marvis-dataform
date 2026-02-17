@@ -1,0 +1,5 @@
+dataformCoreVersion: 3.0.47
+defaultProject: marvis
+defaultLocation: europe-west1
+defaultDataset: dataform
+defaultAssertionDataset: dataform_assertions
